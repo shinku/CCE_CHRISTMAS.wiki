@@ -29,9 +29,10 @@ HTTP：
 基于express的开发，为常规的数据请求也留了入口：
 server代码：
 app.get('/chat/', function(req, res){
-    res.send('<h1>Welcome Realtime Server</h1>');
+    res.send('Welcome Realtime Server');
 });
-{domain}//chat/ 也可正常访问。
+实际访问中也可正常访问，所以是基本解决了azure下基于nodejs 的socket 应用下同时应用常规 http请求的问题。
+
 
 
 
