@@ -1,4 +1,3 @@
-Welcome to the CCE_CHRISTMAS wiki!
 之前公司的项目尝试过使用在azure的web应用服务（pass服务，别于虚拟机）下构建基于nodejs的socket的项目。
 技术点上需要满足
 1.socket通信
